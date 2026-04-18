@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unit Testing Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <h1>🚀 Unit Testing Dashboard</h1>
+
+    <div class="cards">
+        <div class="card">Total Tests: <span id="total"></span></div>
+        <div class="card pass">Passed: <span id="passed"></span></div>
+        <div class="card fail">Failed: <span id="failed"></span></div>
+    </div>
+
+    <canvas id="chart" width="300" height="300"></canvas>
+
+    <h2>Test Logs</h2>
+    <ul id="logs"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
